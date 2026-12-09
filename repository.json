@@ -1,0 +1,8 @@
+{
+  "name": "claude-observability-plugin",
+  "description": "Pipedrive fork of langfuse/claude-observability-plugin, used by the gha-setup claude-code-runner action to send Langfuse traces",
+  "owner": "DevOPS Tooling",
+  "type": "tool",
+  "status": "released",
+  "region-type": "null"
+}
